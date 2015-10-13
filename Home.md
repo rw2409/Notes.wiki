@@ -8,3 +8,9 @@ Availability is for any request received by a server will respond, instead of 'h
 ##[CONSISTENT HASHING](https://en.wikipedia.org/wiki/Consistent_hashing)
 * Requirement: When one of many cache notes is removed from fleet, not all cache keys need a remap
 * Implementation: Circular Hashing (Map key to a circle range)
+
+##AWS Solutions?
+* Dynamo
+* SQS
+* SWF
+* S3
